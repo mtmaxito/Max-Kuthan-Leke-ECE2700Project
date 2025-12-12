@@ -1,0 +1,22 @@
+# Core runtime dependencies used by `ECG_filtering.py`
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+matplotlib>=3.6
+wfdb>=4.0
+
+# Optional / commonly useful packages for analysis or tooling
+# (not required for the core script but helpful during development)
+scikit-learn>=1.2
+seaborn>=0.12
+
+# Development / testing
+jupyterlab>=3.6
+ipykernel>=6.0
+pytest>=7.0
+black>=23.1
+flake8>=6.0
+
+# Notes:
+# - `ast`, `argparse`, and `pathlib` are part of the Python standard library and
+#   must NOT be listed here. Remove or comment packages if you don't need them.
